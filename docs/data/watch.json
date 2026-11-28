@@ -1,10 +1,10 @@
 {
- "built_at": "2026-11-26T16:16:17Z",
+ "built_at": "2026-11-28T15:06:59Z",
  "stats": {
-  "docs": 1835,
+  "docs": 1833,
   "venues": 6,
-  "new_7d": 122,
-  "eligible": 1618
+  "new_7d": 111,
+  "eligible": 1609
  },
  "filed": [
   {
@@ -28,16 +28,6 @@
    "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261123-5193"
   },
   {
-   "id": "ferc:20261120-5383",
-   "src": "ferc",
-   "src_name": "FERC eLibrary",
-   "date": "2026-11-20",
-   "title": "Motion to Intervene and Comments of the Data Center Coalition on North American Electric Reliability Corporation\u2019s Petition filed on 10/21/2026 under RR27-1.",
-   "plain": "Data Center Coalition comments on large-load grid connections.",
-   "docket": "RR27-1-000",
-   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261120-5383"
-  },
-  {
    "id": "ferc:20261120-5248",
    "src": "ferc",
    "src_name": "FERC eLibrary",
@@ -46,6 +36,16 @@
    "plain": "Individual No Affiliation comments on large-load grid connections.",
    "docket": "ER27-526-000",
    "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261120-5248"
+  },
+  {
+   "id": "ferc:20261112-5342",
+   "src": "ferc",
+   "src_name": "FERC eLibrary",
+   "date": "2026-11-12",
+   "title": "Supplemental Comments of Citizens Utility Board of Wisconsin in response to American Transmission Company's 10/22/2026 Deficiency Response and Substitute Agreements filing under ER26-3265.",
+   "plain": "Citizens Utility Board of Wisconsin comments on transmission planning.",
+   "docket": "ER26-3265-001",
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261112-5342"
   },
   {
    "id": "va-scc:PUR-2026-00196:docket",
