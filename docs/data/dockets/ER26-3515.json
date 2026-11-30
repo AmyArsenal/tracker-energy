@@ -1980,6 +1980,18 @@
    "responds_to": null,
    "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261015-5085",
    "has_document": true
+  },
+  {
+   "accession": "20261130-5121",
+   "date": "11/30/2026",
+   "party": "TotalEnergies Renewables USA, LLC",
+   "role": "intervenor",
+   "phase": "interventions",
+   "filing_type": "Motion/Notice of Intervention",
+   "summary": "TotalEnergies Renewables USA, LLC enters the docket as a party without stating a merits position.",
+   "responds_to": null,
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261130-5121",
+   "has_document": false
   }
  ]
 }

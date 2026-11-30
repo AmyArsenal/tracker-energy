@@ -1898,6 +1898,18 @@
    "has_document": true
   },
   {
+   "accession": "20261120-5436",
+   "date": "11/20/2026",
+   "party": "Southwest Power Pool, Inc.",
+   "role": "intervenor",
+   "phase": "answers",
+   "filing_type": "Answer/Response to a Pleading/Motion",
+   "summary": "Response of Southwest Power Pool, Inc. to 06/18/2026 Order Instituting Proceeding Under Section 206 of The Federal Power Act and Responses to Briefing Questions under EL26-68.",
+   "responds_to": null,
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261120-5436",
+   "has_document": true
+  },
+  {
    "accession": "20261124-5230",
    "date": "11/24/2026",
    "party": "Advanced Power Alliance",
