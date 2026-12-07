@@ -1392,6 +1392,42 @@
    "responds_to": null,
    "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261123-5193",
    "has_document": false
+  },
+  {
+   "accession": "20261204-5089",
+   "date": "12/04/2026",
+   "party": "COMITY INC.",
+   "role": "protestor",
+   "phase": "protests",
+   "filing_type": "Comment on Filing",
+   "summary": "Comments of Comity Inc. on ISO New England Inc.'s revisions related to the Integration of Large Loads to the Transmission System under ER27-484 et al.",
+   "responds_to": null,
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261204-5089",
+   "has_document": true
+  },
+  {
+   "accession": "20261204-5228",
+   "date": "12/04/2026",
+   "party": "Plus Power",
+   "role": "protestor",
+   "phase": "protests",
+   "filing_type": "Comment on Filing",
+   "summary": "Comments of Plus Power Services on ISO New England\u2019s Response to FERC 206 Large Load Show Cause Order and Proposed Large Load Tariff Changes under ER27-484 et al.",
+   "responds_to": null,
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261204-5228",
+   "has_document": true
+  },
+  {
+   "accession": "20261204-5234",
+   "date": "12/04/2026",
+   "party": "Environmental Defense Fund",
+   "role": "protestor",
+   "phase": "protests",
+   "filing_type": "Comment on Filing",
+   "summary": "Protest of Conservation Law Foundation et al. re revisions to ISO New England Inc.'s Transmission, Markets and Services Tariff related to the Integration of Large Loads to the Transmission System under ER27-484 et al.",
+   "responds_to": null,
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261204-5234",
+   "has_document": true
   }
  ]
 }

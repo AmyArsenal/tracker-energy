@@ -1932,6 +1932,42 @@
    "responds_to": null,
    "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261124-5265",
    "has_document": true
+  },
+  {
+   "accession": "20261201-5059",
+   "date": "12/01/2026",
+   "party": "TotalEnergies Renewables USA, LLC",
+   "role": "intervenor",
+   "phase": "interventions",
+   "filing_type": "Motion to Intervene Out of Time",
+   "summary": "TotalEnergies Renewables USA, LLC enters the docket as a party without stating a merits position.",
+   "responds_to": null,
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261201-5059",
+   "has_document": false
+  },
+  {
+   "accession": "20261201-5305",
+   "date": "12/01/2026",
+   "party": "Southwest Power Pool, Inc.",
+   "role": "intervenor",
+   "phase": "answers",
+   "filing_type": "Answer/Response to a Pleading/Motion",
+   "summary": "Answer of Southwest Power Pool, Inc. in response to Motions for Extension of Time filed by Data Center Coalition et al. under EL26-68 et al.",
+   "responds_to": null,
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261201-5305",
+   "has_document": true
+  },
+  {
+   "accession": "20261202-5036",
+   "date": "12/02/2026",
+   "party": "PERSISTENCE ANALYTICS GROUP LLC",
+   "role": "intervenor",
+   "phase": "interventions",
+   "filing_type": "Motion to Intervene Out of Time",
+   "summary": "PERSISTENCE ANALYTICS GROUP LLC enters the docket as a party without stating a merits position.",
+   "responds_to": null,
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261202-5036",
+   "has_document": true
   }
  ]
 }

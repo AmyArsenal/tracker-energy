@@ -2174,6 +2174,30 @@
    "has_document": false
   },
   {
+   "accession": "20261116-5416",
+   "date": "11/16/2026",
+   "party": "Silver Run Electric, LLC",
+   "role": "intervenor",
+   "phase": "answers",
+   "filing_type": "Answer/Response to a Pleading/Motion",
+   "summary": "Silver Run Electric, LLC submits Response to the 06/18/2026 Show Cause Order under EL26-67.",
+   "responds_to": null,
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261116-5416",
+   "has_document": true
+  },
+  {
+   "accession": "20261117-5250",
+   "date": "11/17/2026",
+   "party": "PJM Transmission Owners",
+   "role": "intervenor",
+   "phase": "notices",
+   "filing_type": "Status Report",
+   "summary": "PJM Transmission Owners, acting through the Consolidated Transmission Owners Agreement, submits notification of new and revised tariff records filed through eTariff in Docket No. ER27-520-000, under EL26-67, et al.",
+   "responds_to": null,
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261117-5250",
+   "has_document": true
+  },
+  {
    "accession": "20261118-5286",
    "date": "11/18/2026",
    "party": "PJM Interconnection L.L.C",
@@ -2195,6 +2219,18 @@
    "summary": "Comments of Olabanji John Ogunyemi in response to the 06/18/2026 Show Cause Order under EL26-67.",
    "responds_to": null,
    "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261119-5133",
+   "has_document": true
+  },
+  {
+   "accession": "20261201-5321",
+   "date": "12/01/2026",
+   "party": "McGuireWoods LLP",
+   "role": "intervenor",
+   "phase": "notices",
+   "filing_type": "Procedural Motion",
+   "summary": "McGuireWoods LLP submits request to update the service list under ER10-1020 et al.",
+   "responds_to": null,
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261201-5321",
    "has_document": true
   }
  ]

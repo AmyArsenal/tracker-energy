@@ -900,6 +900,18 @@
    "responds_to": "20260828-5278",
    "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261103-5190",
    "has_document": true
+  },
+  {
+   "accession": "20261201-3053",
+   "date": "12/01/2026",
+   "party": "OFFICE OF ENERGY MARKET REGULATION",
+   "role": "intervenor",
+   "phase": "notices",
+   "filing_type": "Deficiency Letter",
+   "summary": "Letter informing Midcontinent Independent System Operator, Inc. that the 08/28/2026 filing is deficient and requesting additional information within 45 days to assist in processing its proposed revisions etc. under ER26-3650.",
+   "responds_to": null,
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261201-3053",
+   "has_document": false
   }
  ]
 }

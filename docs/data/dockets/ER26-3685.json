@@ -1,7 +1,7 @@
 {
  "docket": "ER26-3685",
  "caption": "SPP Conditional High Impact Large Load policy",
- "status": "Awaiting Commission action",
+ "status": "Commission order issued",
  "updated": "",
  "source": "https://elibrary.ferc.gov/eLibrary/dockets?docket_number=ER26-3685-000",
  "phases": [
@@ -143,6 +143,18 @@
    "summary": "ON Energy Storage, Inc. enters the docket as a party without stating a merits position.",
    "responds_to": null,
    "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20260923-5113",
+   "has_document": false
+  },
+  {
+   "accession": "20261201-3043",
+   "date": "12/01/2026",
+   "party": "SECRETARY OF THE COMMISSION - FERC",
+   "role": "commission",
+   "phase": "order",
+   "filing_type": "Commission Order/Opinion",
+   "summary": "Letter order accepting Southwest Power Pool, Inc.'s 09/02/2026 filing of proposed revisions to Attachment AE of its Open Access Transmission Tariff to clarify commitment, deployment, and curtailment etc. under ER26-3685.",
+   "responds_to": null,
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261201-3043",
    "has_document": false
   }
  ]
