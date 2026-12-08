@@ -672,6 +672,18 @@
    "responds_to": null,
    "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261009-3000",
    "has_document": false
+  },
+  {
+   "accession": "20261207-5148",
+   "date": "12/07/2026",
+   "party": "Illinois Municipal Electric Agency",
+   "role": "intervenor",
+   "phase": "interventions",
+   "filing_type": "Motion/Notice of Intervention",
+   "summary": "Illinois Municipal Electric Agency enters the docket as a party without stating a merits position.",
+   "responds_to": null,
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261207-5148",
+   "has_document": false
   }
  ]
 }

@@ -1500,6 +1500,42 @@
    "responds_to": null,
    "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261116-5399",
    "has_document": true
+  },
+  {
+   "accession": "20261116-5417",
+   "date": "11/16/2026",
+   "party": "Citizens Sunrise Transmission LLC",
+   "role": "intervenor",
+   "phase": "answers",
+   "filing_type": "Answer/Response to a Pleading/Motion",
+   "summary": "Citizens Sunrise Transmission LLC, et al., submit Response to the 06/18/2026 Show Cause Order under EL26-71.",
+   "responds_to": null,
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261116-5417",
+   "has_document": false
+  },
+  {
+   "accession": "20261201-3037",
+   "date": "12/01/2026",
+   "party": "SECRETARY OF THE COMMISSION, FERC",
+   "role": "commission",
+   "phase": "order",
+   "filing_type": "Commission Order/Opinion",
+   "summary": "Order Granting Rescission Request re California Independent System Operator Corporation et al. under EL26-71.",
+   "responds_to": null,
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261201-3037",
+   "has_document": false
+  },
+  {
+   "accession": "20261208-5007",
+   "date": "12/08/2026",
+   "party": "WATT Coalition",
+   "role": "intervenor",
+   "phase": "interventions",
+   "filing_type": "Motion/Notice of Intervention",
+   "summary": "WATT Coalition enters the docket as a party without stating a merits position.",
+   "responds_to": null,
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261208-5007",
+   "has_document": true
   }
  ]
 }

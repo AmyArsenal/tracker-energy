@@ -1,10 +1,10 @@
 {
- "built_at": "2026-12-07T17:29:09Z",
+ "built_at": "2026-12-08T17:04:32Z",
  "stats": {
   "docs": 1860,
   "venues": 6,
-  "new_7d": 159,
-  "eligible": 1645
+  "new_7d": 157,
+  "eligible": 1640
  },
  "filed": [
   {
@@ -18,34 +18,34 @@
    "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261201-3043"
   },
   {
-   "id": "ferc:20261204-5234",
+   "id": "ferc:20261207-5273",
+   "src": "ferc",
+   "src_name": "FERC eLibrary",
+   "date": "2026-12-07",
+   "title": "Motion to Intervene and Protest of the Data Center Coalition of PJM Interconnection, L.L.C.\u2019s proposed operational requirements for Large Computational Loads under ER27-522.",
+   "plain": "Data Center Coalition challenges large-load grid connections.",
+   "docket": "ER27-522-000",
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261207-5273"
+  },
+  {
+   "id": "ferc:20261207-5168",
+   "src": "ferc",
+   "src_name": "FERC eLibrary",
+   "date": "2026-12-07",
+   "title": "Motion to Intervene, Comments and Protest of CTC Global Corporation on New York Independent System Operator Inc\u2019s 11/16/2026 tariff filing under ER27-517, et al.",
+   "plain": "CTC Global challenges the rates and rules for grid service.",
+   "docket": "EL26-69-000",
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261207-5168"
+  },
+  {
+   "id": "ferc:20261204-5255",
    "src": "ferc",
    "src_name": "FERC eLibrary",
    "date": "2026-12-04",
-   "title": "Protest of Conservation Law Foundation et al. re revisions to ISO New England Inc.'s Transmission, Markets and Services Tariff related to the Integration of Large Loads to the Transmission System under ER27-484 et al.",
-   "plain": "Environmental Defense Fund challenges large-load grid connections.",
+   "title": "Motion to Intervene and Protest of Data Center Coalition in response to ISO New England Inc.'s et al. 11/13/2026 filing under ER27-484.",
+   "plain": "Data Center Coalition challenges large-load grid connections.",
    "docket": "ER27-484-000",
-   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261204-5234"
-  },
-  {
-   "id": "ferc:20261201-5016",
-   "src": "ferc",
-   "src_name": "FERC eLibrary",
-   "date": "2026-12-01",
-   "title": "Protest of the Independent Market Monitor for PJM to PJM Interconnection, L.L.C.\u2019s 11/09/2026 compliance filing under ER26-3515.",
-   "plain": "Monitoring Analytics challenges grid interconnection rules.",
-   "docket": "ER26-3515-002",
-   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261201-5016"
-  },
-  {
-   "id": "ferc:20261130-5442",
-   "src": "ferc",
-   "src_name": "FERC eLibrary",
-   "date": "2026-11-30",
-   "title": "Protest of the Independent Market Monitor for PJM in response to PJM Interconnection, L.L.C.\u2019s 11/09/2026 filing under ER27-454.",
-   "plain": "Monitoring Analytics challenges grid interconnection rules.",
-   "docket": "ER27-454-000",
-   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261130-5442"
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261204-5255"
   },
   {
    "id": "va-scc:PUR-2026-00202:docket",
@@ -60,34 +60,34 @@
  ],
  "calendar": [
   {
-   "id": "caiso:interconnection-customer-user-group-dec-08-2026-0100-pm",
-   "src": "caiso",
-   "src_name": "California ISO",
-   "date": "2026-12-08",
-   "title": "Interconnection Customer User Group",
-   "plain": "Interconnection Customer User Group will take up grid interconnection rules.",
-   "docket": null,
-   "url": "https://www.caiso.com/meetings-events/calendar/interconnection-customer-user-group-dec-08-2026-0100-pm"
-  },
-  {
-   "id": "miso:interconnection-process-working-group-ipwg---december-8-2026",
-   "src": "miso",
-   "src_name": "Midcontinent Independent System Operator",
-   "date": "2026-12-08",
-   "title": "Interconnection Process Working Group (IPWG) - December 8, 2026",
-   "plain": "Interconnection Process Working Group will take up grid interconnection rules.",
-   "docket": null,
-   "url": "https://www.misoenergy.org/events/2026/interconnection-process-working-group-ipwg---december-8-2026/"
-  },
-  {
-   "id": "pjm:cifp-rbp:20261209-item-01b---stakeholder-comments-on-large-load-registry-draft-manual-lan",
+   "id": "pjm:cifp-rbp:20261209-item-01a---stakeholder-comments-on-large-load-registry-draft-manual-lan",
    "src": "pjm",
    "src_name": "PJM Interconnection",
    "date": "2026-12-09",
-   "title": "Critical Issue Fast Path - Reliability Backstop Procurement - 20261209 item 01b stakeholder comments on large load registry draft manual language",
+   "title": "Critical Issue Fast Path - Reliability Backstop Procurement - 20261209 item 01a stakeholder comments on large load registry draft manual language",
    "plain": "Critical Issue Fast Path - Reliability Backstop Procurement will take up MISO's reliability rules for connecting large loads.",
    "docket": "CIFP-RBP",
-   "url": "https://www.pjm.com/-/media/DotCom/committees-groups/cifp-rbp/2026/20261209/20261209-item-01b---stakeholder-comments-on-large-load-registry-draft-manual-language.pdf"
+   "url": "https://www.pjm.com/-/media/DotCom/committees-groups/cifp-rbp/2026/20261209/20261209-item-01a---stakeholder-comments-on-large-load-registry-draft-manual-language.pdf"
+  },
+  {
+   "id": "caiso:department-of-market-monitoring-oversight-committee-executive-session-dec-09-202",
+   "src": "caiso",
+   "src_name": "California ISO",
+   "date": "2026-12-09",
+   "title": "Department of Market Monitoring Oversight Committee Executive Session",
+   "plain": "Department of Market Monitoring Oversight Committee Executive Session will take up wholesale-market rules.",
+   "docket": null,
+   "url": "https://www.caiso.com/meetings-events/calendar/department-of-market-monitoring-oversight-committee-executive-session-dec-09-2026-0800-am"
+  },
+  {
+   "id": "caiso:market-simulation-extended-day-ahead-market-enhancements-2026-dec-09-2026-0100-p",
+   "src": "caiso",
+   "src_name": "California ISO",
+   "date": "2026-12-09",
+   "title": "Market Simulation - Extended Day-Ahead Market Enhancements 2026",
+   "plain": "Market Simulation will take up wholesale-market rules.",
+   "docket": null,
+   "url": "https://www.caiso.com/meetings-events/calendar/market-simulation-extended-day-ahead-market-enhancements-2026-dec-09-2026-0100-pm"
   }
  ]
 }

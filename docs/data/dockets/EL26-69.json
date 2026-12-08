@@ -1308,6 +1308,54 @@
    "responds_to": null,
    "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261110-4002",
    "has_document": true
+  },
+  {
+   "accession": "20261116-5415",
+   "date": "11/16/2026",
+   "party": "New York Transco LLC",
+   "role": "intervenor",
+   "phase": "answers",
+   "filing_type": "Answer/Response to a Pleading/Motion",
+   "summary": "New York Transco LLC submits Response to the 06/18/2026 Show Cause Order under EL26-69.",
+   "responds_to": null,
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261116-5415",
+   "has_document": false
+  },
+  {
+   "accession": "20261207-5121",
+   "date": "12/07/2026",
+   "party": "COMITY INC.",
+   "role": "protestor",
+   "phase": "protests",
+   "filing_type": "Comment on Filing",
+   "summary": "Comments of Comity Inc. on the New York Transmission Owners' proposed Large Load Security Agreement under ER27-529 et al.",
+   "responds_to": null,
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261207-5121",
+   "has_document": true
+  },
+  {
+   "accession": "20261207-5168",
+   "date": "12/07/2026",
+   "party": "CTC Global Corporation",
+   "role": "intervenor",
+   "phase": "interventions",
+   "filing_type": "Motion/Notice of Intervention",
+   "summary": "CTC Global Corporation enters the docket as a party without stating a merits position.",
+   "responds_to": null,
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261207-5168",
+   "has_document": true
+  },
+  {
+   "accession": "20261208-5007",
+   "date": "12/08/2026",
+   "party": "WATT Coalition",
+   "role": "intervenor",
+   "phase": "interventions",
+   "filing_type": "Motion/Notice of Intervention",
+   "summary": "WATT Coalition enters the docket as a party without stating a merits position.",
+   "responds_to": null,
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261208-5007",
+   "has_document": true
   }
  ]
 }

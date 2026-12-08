@@ -2148,6 +2148,18 @@
    "responds_to": null,
    "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261120-5248",
    "has_document": true
+  },
+  {
+   "accession": "20261208-5007",
+   "date": "12/08/2026",
+   "party": "WATT Coalition",
+   "role": "intervenor",
+   "phase": "interventions",
+   "filing_type": "Motion/Notice of Intervention",
+   "summary": "WATT Coalition enters the docket as a party without stating a merits position.",
+   "responds_to": null,
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261208-5007",
+   "has_document": true
   }
  ]
 }
