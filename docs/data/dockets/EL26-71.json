@@ -1511,7 +1511,7 @@
    "summary": "Citizens Sunrise Transmission LLC, et al., submit Response to the 06/18/2026 Show Cause Order under EL26-71.",
    "responds_to": null,
    "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261116-5417",
-   "has_document": false
+   "has_document": true
   },
   {
    "accession": "20261201-3037",
@@ -1535,6 +1535,18 @@
    "summary": "WATT Coalition enters the docket as a party without stating a merits position.",
    "responds_to": null,
    "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261208-5007",
+   "has_document": true
+  },
+  {
+   "accession": "20261208-5272",
+   "date": "12/08/2026",
+   "party": "CTC Global Corporation",
+   "role": "intervenor",
+   "phase": "interventions",
+   "filing_type": "Motion/Notice of Intervention",
+   "summary": "CTC Global Corporation enters the docket as a party without stating a merits position.",
+   "responds_to": null,
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261208-5272",
    "has_document": true
   }
  ]

@@ -1452,6 +1452,18 @@
    "responds_to": null,
    "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261208-5007",
    "has_document": true
+  },
+  {
+   "accession": "20261208-5093",
+   "date": "12/08/2026",
+   "party": "Sierra Club",
+   "role": "protestor",
+   "phase": "protests",
+   "filing_type": "Comment on Filing",
+   "summary": "Comments of Sierra Club o/b/o 93 members in response to FERC's 06/18/2026 order to show cause under EL26-72 et al.",
+   "responds_to": null,
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261208-5093",
+   "has_document": true
   }
  ]
 }

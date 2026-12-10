@@ -1992,6 +1992,30 @@
    "responds_to": null,
    "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261130-5121",
    "has_document": false
+  },
+  {
+   "accession": "20261209-5178",
+   "date": "12/09/2026",
+   "party": "Maryland Office of People's Counsel",
+   "role": "intervenor",
+   "phase": "notices",
+   "filing_type": "Procedural Motion",
+   "summary": "Maryland Office of People's Counsel submits request to update the official service list under EL24-81, et. al.",
+   "responds_to": null,
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261209-5178",
+   "has_document": true
+  },
+  {
+   "accession": "20261210-5087",
+   "date": "12/10/2026",
+   "party": "Illinois Municipal Electric Agency",
+   "role": "intervenor",
+   "phase": "notices",
+   "filing_type": "Procedural Motion",
+   "summary": "Illinois Municipal Electric Agency submits request to update the service list under ER26-5 et al.",
+   "responds_to": null,
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261210-5087",
+   "has_document": true
   }
  ]
 }

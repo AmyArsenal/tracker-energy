@@ -1992,6 +1992,18 @@
    "responds_to": null,
    "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261208-5007",
    "has_document": true
+  },
+  {
+   "accession": "20261209-5222",
+   "date": "12/09/2026",
+   "party": "Plus Power",
+   "role": "protestor",
+   "phase": "protests",
+   "filing_type": "Comment on Filing",
+   "summary": "Comments of Plus Power Services on Southwest Power Pool Inc.'s large load tariff revisions and Show Case response under EL26-68, et al.",
+   "responds_to": null,
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261209-5222",
+   "has_document": true
   }
  ]
 }

@@ -912,6 +912,18 @@
    "responds_to": null,
    "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261201-3053",
    "has_document": false
+  },
+  {
+   "accession": "20261210-5087",
+   "date": "12/10/2026",
+   "party": "Illinois Municipal Electric Agency",
+   "role": "intervenor",
+   "phase": "notices",
+   "filing_type": "Procedural Motion",
+   "summary": "Illinois Municipal Electric Agency submits request to update the service list under ER26-5 et al.",
+   "responds_to": null,
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261210-5087",
+   "has_document": true
   }
  ]
 }

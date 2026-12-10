@@ -684,6 +684,18 @@
    "responds_to": null,
    "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261207-5148",
    "has_document": false
+  },
+  {
+   "accession": "20261208-5087",
+   "date": "12/08/2026",
+   "party": "EARTHJUSTICE",
+   "role": "intervenor",
+   "phase": "notices",
+   "filing_type": "Procedural Motion",
+   "summary": "Motion of Clean Energy Advocates and Community Organizations to Consolidate Proceedings and Establish Paper Hearing Procedures, or in the Alternative, to Condition Acceptance and Request for Shortened Answer Period and Expedited Action under ER26-3552.",
+   "responds_to": null,
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261208-5087",
+   "has_document": true
   }
  ]
 }

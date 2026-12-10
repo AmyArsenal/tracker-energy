@@ -2244,6 +2244,30 @@
    "responds_to": null,
    "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261208-5007",
    "has_document": true
+  },
+  {
+   "accession": "20261209-5106",
+   "date": "12/09/2026",
+   "party": "CTC Global Corporation",
+   "role": "intervenor",
+   "phase": "interventions",
+   "filing_type": "Motion/Notice of Intervention",
+   "summary": "CTC Global Corporation enters the docket as a party without stating a merits position.",
+   "responds_to": null,
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261209-5106",
+   "has_document": true
+  },
+  {
+   "accession": "20261210-5062",
+   "date": "12/10/2026",
+   "party": "Illinois Municipal Electric Agency",
+   "role": "intervenor",
+   "phase": "notices",
+   "filing_type": "Procedural Motion",
+   "summary": "Illinois Municipal Electric Agency submits request to update the service list under AD26-7 et al.",
+   "responds_to": null,
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261210-5062",
+   "has_document": true
   }
  ]
 }
