@@ -1958,6 +1958,18 @@
    "has_document": true
   },
   {
+   "accession": "20261210-4000",
+   "date": "12/10/2026",
+   "party": "THE OHIO MANUFACTURERS\u2019 ASSOCIATION",
+   "role": "protestor",
+   "phase": "protests",
+   "filing_type": "Comment on Filing",
+   "summary": "Comments of The Ohio Manufacturers' Association re enormous financial stakes regarding uncertain and/or overstated forecasts of data center power growth, and infrastructure decisions etc. under ER26-3380 et al.",
+   "responds_to": "20260731-5214",
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261210-4000",
+   "has_document": true
+  },
+  {
    "accession": "20261210-5087",
    "date": "12/10/2026",
    "party": "Illinois Municipal Electric Agency",
@@ -1968,6 +1980,30 @@
    "responds_to": null,
    "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261210-5087",
    "has_document": true
+  },
+  {
+   "accession": "20261210-5297",
+   "date": "12/10/2026",
+   "party": "New Jersey Division of Rate Counsel",
+   "role": "intervenor",
+   "phase": "notices",
+   "filing_type": "Petition for Review",
+   "summary": "Petition for Review filed in the United States Court of Appeals for the District of Columbia Circuit of the Maryland Office of People's Counsel, et al. re Order issued 9/29/2026, under ER26-3380, et al. (Case No. 26-1352).",
+   "responds_to": null,
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261210-5297",
+   "has_document": true
+  },
+  {
+   "accession": "20261211-0010",
+   "date": "12/10/2026",
+   "party": "EAST KENTUCKY POWER COOPERATIVE, INC.",
+   "role": "intervenor",
+   "phase": "notices",
+   "filing_type": "Petition for Review",
+   "summary": "Petition for Review filed in the U.S. Court of Appeals for the Sixth Circuit of East Kentucky Power Cooperative, Inc. re Order issued 09/29/2026 and Denial Notice issue 11/30/2026, under ER26-3380, et al. (Case No. 26-4108).",
+   "responds_to": null,
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261211-0010",
+   "has_document": false
   }
  ]
 }

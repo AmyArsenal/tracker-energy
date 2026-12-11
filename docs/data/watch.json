@@ -1,12 +1,22 @@
 {
- "built_at": "2026-12-10T21:15:42Z",
+ "built_at": "2026-12-11T22:20:37Z",
  "stats": {
-  "docs": 1866,
+  "docs": 1862,
   "venues": 6,
-  "new_7d": 140,
-  "eligible": 1662
+  "new_7d": 133,
+  "eligible": 1660
  },
  "filed": [
+  {
+   "id": "ferc:20261210-4000",
+   "src": "ferc",
+   "src_name": "FERC eLibrary",
+   "date": "2026-12-10",
+   "title": "Comments of The Ohio Manufacturers' Association re enormous financial stakes regarding uncertain and/or overstated forecasts of data center power growth, and infrastructure decisions etc. under ER26-3380 et al.",
+   "plain": "THE OHIO MANUFACTURERS\u2019 ASSOCIATION comments on PJM's data-center resource-adequacy fast track.",
+   "docket": "ER26-3515-000",
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261210-4000"
+  },
   {
    "id": "ferc:20261201-3043",
    "src": "ferc",
@@ -36,16 +46,6 @@
    "plain": "CTC Global challenges large-load grid connections.",
    "docket": "EL26-70-000",
    "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261208-5273"
-  },
-  {
-   "id": "ferc:20261207-5168",
-   "src": "ferc",
-   "src_name": "FERC eLibrary",
-   "date": "2026-12-07",
-   "title": "Motion to Intervene, Comments and Protest of CTC Global Corporation on New York Independent System Operator Inc\u2019s 11/16/2026 tariff filing under ER27-517, et al.",
-   "plain": "CTC Global challenges the rates and rules for grid service.",
-   "docket": "EL26-69-000",
-   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261207-5168"
   },
   {
    "id": "va-scc:PUR-2026-00202:docket",
@@ -85,7 +85,7 @@
    "src_name": "ERCOT",
    "date": "2026-12-16",
    "title": "Training for Large Load Portal - Webex Only",
-   "plain": "Credit Finance Sub Group will take up large-load grid connections.",
+   "plain": "Performance, Disturbance, Compliance Working Group will take up large-load grid connections.",
    "docket": null,
    "url": "https://www.ercot.com/calendar/12162026-Training-for-Large-Load"
   }

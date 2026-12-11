@@ -2004,6 +2004,18 @@
    "responds_to": null,
    "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261209-5222",
    "has_document": true
+  },
+  {
+   "accession": "20261211-5103",
+   "date": "12/11/2026",
+   "party": "Silverton Power, Inc.",
+   "role": "intervenor",
+   "phase": "interventions",
+   "filing_type": "Motion to Intervene Out of Time",
+   "summary": "Silverton Power, Inc. enters the docket as a party without stating a merits position.",
+   "responds_to": null,
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261211-5103",
+   "has_document": false
   }
  ]
 }

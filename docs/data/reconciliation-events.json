@@ -31009,8 +31009,3200 @@
       "record_id": "PUR-2026-00196",
       "source": "va-scc",
       "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:8841821dc45143be2e8b80886f4af6d1dcab6c9148bf9b66ca48a7d97704cc44",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20261208-5093",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:0fac102a7b2c355b4c8afbd4c4e27e27daabbd0f0d34eeff3fcc41c0a8bedae7",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20261204-5228",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:ad2f353ff1136852c0d838aa2853ae5a3776b46569538d01ed4932f7577b9ae9",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20261204-5089",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:6a8798c14e32026cbf69ba6e42644d09fb80824342f16faec8d05b49411b19db",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20261201-3043",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:5a974be1801b840b5b3e392c29cd8e7c69900be7222e5ff2891019babc58370e",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20261201-5321",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:1b4a110c97cb9b59eedef8a5b34aaabf2bb702457cb4f3d6a7ffb7731740e024",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20261123-5193",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:22e8f0c260bf0b1408d7c760afafe51a314dc8a04393bd26b946ad49ecc420d6",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20261119-3138",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:25510f436e3762d395a6222a8326d49cd125c43a21083b3b7accbf3070d3019d",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20261119-5176",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:34f024adc285f1ee86e2f6f432cc509e98ba8d608d8cbd54e404a859e775c71d",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20261119-5133",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:7af2604c91abf47d823d8ab75fd9db68089d8c05fe9687ae15bf8fc85229dcd8",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20261118-5286",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:6db02613a9c6ddb27c7790c4452986f690152fce4e4f3727252bc86dd869f504",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20261117-5250",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:233d2b41698ade68d2d38f35b82a4620431c04faee0af3b49d5a46572492d175",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20261116-5143",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:bb12ceca5345646897981c1780c43f459a39f9e1dcbd3a6fcb4fb01c24de9277",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20261116-5416",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:572098e6c142ac1a98288b99f2ddda0137442db6ceb8928a7184b76e443948a6",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20261104-5112",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:90742d5edbf66ff7ce70977e25c31ac8dba67ed044b75fb8cc32e9316208b3ab",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20261021-3034",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:fad01da74df996ed26b1430ffe174b377bcda5efc9f2e9b112cffd3de17026fc",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20261013-5136",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:77c24daa5184c5c849d5099e6e172352b55fdb5dea376ffbc78fcad76b25c233",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260923-5113",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:a4c910b8815b8936bb4c8d7b01dea45c9a031b010eb7075cc18fd913bd6e7578",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260921-3020",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:296ba509739598c19986acc44b0f38adb5532da97b5cb46c258d78e5d599f1d7",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260921-3056",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:2b4976e508acd216aa711b4bd7e7b4ccaf7e9f14389f6617f315deda8502e00d",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260918-5092",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:ddbe8f4bef014dcc2a6dea769c065dab2b0be1c1e26e7c237f4e3a1926885dbf",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260917-5262",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:04509d3873c71284500e40a001112c1e6a64744773864273d66faaa39f771475",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260916-5057",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:a3c85268f97725000d1b5b2b6045a3b0938677c0f36cc541317b2ece62b21db7",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260916-5153",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:b52cb71be5efc502016bc4dcc5b8ba042d9d5b8879bbf5220b8ca11440c4e7b3",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260914-5179",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:a783fb03652d363275d3db45e28083b76751652ca57afdb1305fbdb70455282c",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260910-5169",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:11cf4ed46580558834bbb6764374b18e78f639d1917c65b46b8203a52a8d4b67",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260909-5038",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:a5a1352d6fb93f82cac0ebedb15a3054f544e2cfc6ad51abc87d6d66c19fcb02",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260908-5095",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:8d5e9317dda94345cb49e82d333481e978cb2efe93236d1867b3bcaa873ea672",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260908-5127",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:9a48201ba2e14175a47c8b3a1a60264e43cf4d1df6d072009192ff3c73dd9675",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260903-5111",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:1013d888bdd6386414f7a88bd32c6bcfa673779c24d59c29a43f78fa4053e37b",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260902-5029",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:919868acf9a990efebc52fa826ef90bdd1af96b362be57e54d54302be35a14ad",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260902-3072",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:8c13222ec0865ae683a5020e17417c1c1b2a6c4b94724c37f0511ad0fa64857b",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260902-5062",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:4e37f34d7e00fba1bd117109bbfb59c228c4680bdd49eb7eb66cbaa58f4ac32a",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260901-5264",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:f90e5fe61219683b31b594693c7ed5706cc5ba30972c7ef54c5c6751b5afb87f",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260831-5168",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:9488d3662b45e3fefccd70b4f92e179aeeadf15ea511378e2f1522a22e648b2f",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260831-5060",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:daf60789d27e0691f326c155912f8c177ed785dc48ff148d4831b717261d169f",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260827-5097",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:2b8274e73f6bec84c1a817c00cd4b7e97e66207f3adc8046ff8ebdb2b6b4a3e2",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260824-3091",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:20ed54be471cbd30931c8ba8ee604ec54bc6f34c2afadb4b19474456707ba3cb",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260824-5076",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:9aab1c8c2e3994386bdaff27119d9cfbac1135c6189a3de87c500dc6c9125523",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260824-5023",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:78060bc15421e8149af9ce0f031a16f78d8edade94c05db5cbd292de0dd7ca36",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260820-3006",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:97c2c2b85b6e8b4ab8eeac033e8db5d0085f4726ceff10c47207c287caa34eaa",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260820-3020",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:1bb814ef0d45dcbce796282c02ddbae51ddc613fd95c24d1303e694c40688fef",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260819-5060",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:707c9c4f568eae6925a3555e16996b3d7686ff5f7f47209eaff803a833f587d1",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260817-5180",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:ce8f42c72f5fad6139e6707c1537eca6af890c1da89a410f5d6868b4dc923448",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260814-3059",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:f9bd106176b06db019ee278c7509813768421d96ce447b26771dd4fa23ca0591",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260814-5005",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:e26d523407c204a4a75748e501b7ab3e9384476722917a42290419c1c43c5e92",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260814-3056",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:266620952c934dd80443df6f5e5f3f05ee5cd03f5158f5a209c31b670f947744",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260813-3025",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:950704f2e372bdc5f3791bc05bce51041a079768c5690642ca49952b7bcae37c",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260810-5062",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:fe7b80b7cc29a4e9d081d4ddd3ba68e4baef2e7cbfc6038e3847b32e551f9814",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260807-5219",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:72f8a248dd4db22900d68d7bbb2f28adab8aa6c345f2412b4bacdb1d37615852",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260807-5196",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:f7654cb6d800653bff2450b0959ec1c609b3d5dda67b85b239263c80b4248016",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260804-5159",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:1bccb4b25f3d547dd20851f02b968554e49971500412ae8f8604182218a27775",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260804-3065",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:8038a2c237d5d8d9b6c497b447c507f9ae51b8df438878aefc1b7aebb4468453",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260804-3070",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:184c37b5e4608810007fddc2def6fe6b0379ac8ec17767a35708e1e2d19ee099",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260803-5261",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:5ff6050633878e698f2aaefaec93a36ff3657cc7832bfe117b463b54fdab72ef",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260803-5234",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:dad6c695f14de1e175e906bb5135856d17e51efac8795808d01b5bffcd6730d6",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260803-5199",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:5621ec89ccc70b97f51dd244006e374954850b5972fdf3ba1aafb7e1755f565f",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260803-5106",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:f879b90ed3ccea8b74dd021619899cd313624f1f79a0c729b4c83f289c7c0f02",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260803-5083",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:5fd27af71d1f0bb0166c25d79df01bcf3ec65f9132af579a2d592c247ef64928",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260730-3026",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:e9b41ec5a65174bd8a04b42481a5e873f5ce44d2de4789e5c98c6b9b25eb13c5",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260728-5074",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:7a59add55e7227bb4a9741c0a22bb9c820870f7dbf854173d8388e5a2dd4b0f0",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260728-5070",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:11344fdd92c7d027c3ec37dc439e4af11d1e735b19eb90f1f8a57c1d87f0629b",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260728-5084",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:858a7c4e9d172313c04f2896c056f912a983a3c1626d2d8e97059f0f29e596b0",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260728-5071",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:543d589b1fdc65837560b28c8245d148968059682d0568de374b143543b26f04",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260727-5232",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:670d8c05bc5da8b23c1f4c2b494dc547b0d1f858b92cc9619f2005453465b58d",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260727-5233",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:67c006e6d5387458063fab5fd2ee8ca3bbc4f0fbe212786aeae03f2ecb8d12d5",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260724-5386",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:af3367e0b2b865007045ea1fc8046b2a44195fc65ce3d5de9a32d9e3014496ca",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260723-5143",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:9b877448d69d492a695b194b53ae982082fca1292284e4c0ab338f2dd6e09edd",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260722-5175",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:04ee34e15c064668120e581df0a9993b07ac455a14d99f76c4f696d4036310fe",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260720-5198",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:ff27549fe4ede10a3c10cabfe7816563bcb48c103e1650945d269473d265b4a7",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260720-5203",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:f98cbd099b9891021daac44ef702f4b330b90967ec1f4cd5e1b79f440db2be36",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260720-5172",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:c9a232703b02ae647c91d9b27388019bd91ee1a327753772836198d6d0e31c8b",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260720-5216",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:e1eac0788314b1c43dd8160a0f19e158ab2813c537d45ebeb7bf7eb39c7585b3",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260717-5258",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:d6b2a75f8d1b556006c0cc2283a66b10fc7d90932811bc72c0de8085923a9ded",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260717-5246",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:79a64471c792c512d1c0e684bbd10878638b82a1ccb9616a04df92d67f47f548",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260716-5109",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:e5c5eaffd2cb71fdb3ebc40f5874ae8b96aa4af2c9bb74f3ebf321df407ae70e",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260714-5084",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:052645657f8e7d6afb87ac5adbeefcd153c666f87604bcc77fdc3be24eb06e4a",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260714-5099",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:9416e87af194e2708126291afb7317b858586281eb5fb2abea4e0bf471849bab",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260714-5047",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:fd4760f38c126a3727d1bcb0440614af1d9afba2d18d5f9712afa706aaebce06",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260710-5178",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:3d1b31cfbd7bc963a5b3953fc959d601d0e0c9a19855a09c626bd21e4fef1437",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260710-5025",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:dedd714148a59002af86b3bb88c84636b64bab4f79393b4a084947ef8b3d8521",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260710-5076",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:7654c8f579f2abac9b19c9de1011d97f83d8375b3d3420f959d2b29a11a1e734",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260710-5084",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:cb47a50908efc4b7a96b8e04aaab7db4d7b56d557d3c91b5c80330aed6f20652",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260710-5030",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:3525f84ca40200503cc8550fc8488b5c1eda88ce9b1474163d333d75c3674406",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260710-5005",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:00d35572f5a0d6d74fd66d46155badc63479ed58746c195286cc3e7c466b1b15",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260709-5321",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:8a243e6b60e564fc2cccb337295fca4f05079274bd16a45c173da1697c287f5b",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260709-5287",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:a35eb6ced3e084b5aa66f87bb1cb084823d90418335de15f425fa58d7325654c",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260709-5255",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:49d757277e8bd4316e67058358f14578f4b37208213aa5468f6157b55179afee",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260709-5182",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:3586c1a483f5d40a47d996d964d965c75b53839dfaad273ec9ed08fa2bc63f34",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260709-5132",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:8710f752b059703a42d8af6be5e47f6b96a834c580b3d50bbe585f4d5ef3000e",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260709-5122",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:6cd860cfbf33aadcf044df0860f7736c1d27f2d07211d899793c3201428ee418",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260709-5095",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:0aba31214e53a17a28541168fa604159a6728f5bc3e48fa896f429938f04fcd6",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260709-5063",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:f0f2b75b6bd227b35cb8920e2b0a51782eadbb202be2f72a4466c207706471ae",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260709-5009",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:d77b5e033a32dd70a5bb4557b16f4b44772209589390c0da8a30b0ad6e36efab",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260709-5324",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:1f59edff6de6b021d60c7a7c9b8198f4d9211501e4978d935da1d79e7ed534ed",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260709-5295",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:496359f203936460b442ee64d80e38af2d4546276a5623621135c9c3be82abe7",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260709-5280",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:bc8f9a4f4dbfa55b1cf367180b649ea90f24ecea5512f20b5d0e439590d462cb",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260709-5233",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:b2d25b6d752281334d84cb4326bc7789683b027fe193406b211783ea27e8358f",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260709-5205",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:28667a18dcae4624d7be62e43922d6dfedce5e3725b04cfb298e12354d0efcdd",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260709-5175",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:e31f0beb31b3520e125ebdefdd4a99cefdf8dc7b1bc5a94b3e8eb1997d5e4048",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260709-5121",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:4d98940193ee53d3531bc6cc196f2574e886fbeb0077b9f72dacd991a5fdd1be",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260709-5117",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:6f4fafba3b93051e4bb55021124bc9388e605f895d43619292019e83e9d9e9cd",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260709-5051",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:974b8261a3ef1c1523f9634654b23365a42462626fc3a1d2e71ffbfc89e840b8",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260709-5026",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:0f98be09766bf4f01f5cad8153780e1ca2f1a0bd28358f9efde05ef665f5de7a",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260709-5014",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:a6c8af39a5ada5204fbadc11917d371bf1bece8665d58fdcbb2e0bef719266f2",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260709-5304",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:dd1fcdb6d4455ca2d038c0911ed5932d19610e5f695dd9a1f4a821be05704066",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260709-5256",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:51b2227970dba6be9affe433893256ad20beec4f5587ba2085154ebd54af2ef9",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260709-5240",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:c0404e57dfb52bca2a550836308e36a25ec9f0b74a784d711b4b3f1a8eb0ef5d",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260709-5206",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:6f725931407d4bd6074ee9f6e2ea9bb0022586e79846970cf26746d0f662b8e1",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260709-5168",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:b05b5859ac73f2c70aac830249d16a6d4cafaaab9980ae2484f75ae23591e58d",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260709-5142",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:6d11ddcb48f54dc4d1cf2004efd564def441bac4d697bd2b2e5c4be39727d252",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260709-5331",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:2d4d05ebe58a13272f80e3ae83c0cdfafe42da7c2fee70f403dda4aaec23e5a3",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260709-5269",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:8756a1ea6a44366d68a2f4c9df189c27aa9debe6f841b95239e2d46d0b07fe99",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260709-5234",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:4b06800c832a05727e4ee7a4dd85cdf04a48f1e8105b0cec32727695a1d3ccfc",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260709-5207",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:988aa5e4f5b2e52b4d5574aba53170c84cdd22811f8c3e2cd5c47343cf1fa430",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260709-5185",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:25dac401718f23e8e3538ea9430d90b172208a0502d43e8eaa1772ce675bd5bd",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260709-5179",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:fbbafae82ed20c604b703b3abe179464fec2c9e839d5d4ba929ba1e0085094e8",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260709-5164",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:f7da3339948dc29303899d5e89d5d6f49f4119461b5bd99d08d49c1acb9c3e74",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260709-5135",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:3eba417d156dbe4dcd1a97f4281696597cb7ea07023dedef655854acd60473eb",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260709-5094",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:632b58d46b49938a8186524be91dcae368efcd2c69b9c93f029aed8fb1b192b3",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260709-5103",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:f0b7a8a0eb293309bc6eb3e7389a90a8e84a829ef8e789e7dfc5628a12a4bc74",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260709-5072",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:31342a1bf83f65c3782fad7d16ebb94d299baef126deac1dc3f32a3a1ce2633d",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260709-3012",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:9235cb17570afb236008d7547227fe2100042f35240820acbe0d4c14d6b5be10",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260709-5268",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:a2c80f0bc82942542c3a3d1ef816bc95d98c802013e92bdf1b325278f9b05e91",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260709-5066",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:a744819d91cf5b29499e688f0ec9ddaf45e34f74ae67e137f85f68b0571a734d",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260709-5317",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:be76fd68b813bf1e9c9df70903423b5049c2ba10bdddc3a52535f1ba961600bf",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260709-5193",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:f0fe941c6c3f53aa73a3f7ec7daf63a2832bde14410eae2fbe7c33780a4a8e12",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260709-5159",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:c058dfb88a5c51a7c1356c2287e90d77d9a95cf18e8d642a807e6acfc37242a1",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260709-5131",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:d33fcd7fbc4328ac0416bc953f3cb160166beff185885d0d2c4cc32c7f4e7470",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260709-5082",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:8077b31e4b8fbef609e57284a3185afe1d79216845134165279b58fa5cee95bb",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260709-5065",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:ec0e6838cafb61e9a29c17f7ad565dea21aa1667bc0409f4af982f825d0ca1d3",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260709-5016",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:5433078a53ea3503b3fd4e704974d81e8bf84c8de340f07733968e2d903f33b4",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260709-5238",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:07a26e0db7146e77bf48ef2a0b06cfd88f4728ab128b61684eb0485774944eb7",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260709-5239",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:39336ebab5f6fe05695fb2417df67d87eded84cb84d40ff0722e69dd63000f15",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260709-5152",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:83d675a1b203801894485cefd8bdad915b46d9b09a9e977df6bf09b8dc5249ad",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260709-5069",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:24160742309fdf99bef76318137461fb341cf7ded0d96a56da9583bab57cde50",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260709-5043",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:09dc1d4751fa07a481ec95ccb3f56f58df45e08991ab2ea4afc24e3a3fdd35d8",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260709-5221",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:6e92e65de720b33cccdb5e8dd831bc99a39a40e15f33482684b85ba5d2b22e38",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260709-5209",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:3d2f1060f16cf3ac3632e22fd60e01760f2351b4f94cf5e09c6a2769e35255fa",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260709-5114",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:0d3be463055b9f13de874a32f27df398cf233a8e69634beef0021b221d5d97e1",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260708-5196",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:3015258d718be82aefec5f2193a893214d174fd7aef0da14d4cb844b4355d02d",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260708-5190",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:6a421c815034b58f81f73844343d5422cb17f578c5f83d785f74bf2c3f3b3bc5",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260708-5178",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:e47a32a0a29a609c207f3902339e042beac0ac4928220eb1b5cfac270efd516d",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260708-5126",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:87af01ad07b4c2bd0e5a6883f2f4ad7962275fa945575632cd9eb6aac7ea0cf8",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260708-5012",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:0744229af45131517b23764c3c4ccbb6758c0ca33b13419b760636d4839bba73",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260708-5011",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:52a64ddd56d93235d96245ff42049591c2754470e4ebe62b7c54acf6d76c96e7",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260708-5149",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:8376b8d81ff7444c8e6320967b4d6dd76b72ad2b54a48b26654bf1c5035a05fd",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260708-5142",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:743afadc1fc859db6a9dd944d9f8a4a12d8e14c2ba6266796df7df2883ca3ddb",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260708-5132",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:10c99f422855dd686a991b8852f3d289e0a1302af13394dfe6e946f5a0a0717f",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260708-5128",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:cd1131919417edf80a68be1e6700cdf24d4de4397e787792a17aa18fa0a3d939",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260708-5061",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:e6f6efb124363a10a37c919b7f0533e566f36240e8db708680b3e4427ac03c6a",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260708-5057",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:c66e03bdedbc47567aa528e5bb5dd35b72e42991d7e1c8c76b8fffe9a19a354d",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260708-5151",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:8fff836738514d713ebcfa9551677e5ce985821c1c8d5d66cec53b4be223e4c4",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260708-5040",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:457f874c261264ad887ca92cdcc6508f5afde671862fc2798db2e8748e1ceca6",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260708-5195",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:aa0634ba97a8d0c97a694b225990ec3c6e6bbbd2fd9cde85855fd936134e1183",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260708-5137",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:0b98f6d70708e395a18c8d89543031a148ad582d7c3c6cb836303e56548e8815",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260707-5069",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:b53766d487d855e736a113bfb6e6981f39fb16963ccf7035fb28eca7bb5f7e10",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260707-5066",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:c210e951bd522d312ae4767f5cd427464315c83ea336a7aa3782beeb0e9a1559",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260707-5106",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:49540c8989911db16fc86b56bb41e412af1d42cecbd641b2408f7928fe8127e0",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260707-5070",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:eded47fe3572937c576b9804076cc84d4778f16322c153537fa746681746177c",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260707-5067",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:df5c5015e2d98f262aab4ffefa41bd6e77de85d92dc6a28ce3a4a198fe663d5b",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260707-5055",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:5c9ce40083741776e1a077a5c1fab30182a3cda77910cc837ec2bc0058f76955",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260707-5030",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:213b77c3cd15e4026200a2b463656ffa88cbdbea9a663a17fa16d35a2daca7ca",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260707-5021",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:6e33e822de701f0430dbee992627987fb682d4cd361425e7d9450b73b6567122",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260707-5079",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:9d8f4ac0872779fa4ecca5ed6d78ccc7d947e95022b10cf910ae59f1373c9773",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260706-5118",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:80ef6a4f3ee8564208a8131d9d696475670a8ea9065d67dc9dbe173384e8b148",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260706-5064",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:89aa2fcfc132837e8787f2a56220025c328dc836733af996913f6c951b2f5d27",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260706-5203",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:355af7c4eb7d0d09dfb0e0be814bcb24da852854bc12ff8863ed074b4bc61c96",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260706-5043",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:b0718cc70faf2c5faa8e60be2e38fb4a43c66f6fed3bde42e70289aff5fd3f9b",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260706-5112",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:535afadf0ca6d095483e93f38374d1bd0e3db8352fb999b17d6daf67a1cdf083",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260702-5191",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:20a9059769af94798b7358dbac78b126219e0e17c66074feb0d34daa4ab7d070",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260702-5042",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:7bbbc76d3931531ed3594106b8bbeb54b662acda6c1958ee707eaf72d8667b4a",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260702-5041",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:9595f07ec1d211552ff9df91873221934364bcbaf402992822a660d018ec8d0a",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260702-5170",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:4df1e18cd5bf16d538f2b4c36df4efd54559ed3d35da1ec4eea37c3d03a422bd",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260702-5058",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:2f808719d6096010b495d57956f0a88cb86d8a148ef00cc8bd089ea10c06e79e",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260702-5176",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:7f227ba5ae23c26b96fb764877147ae3e0cf8918f92a3d0b8418f8ae5e0c1a22",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260701-5387",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:b25f436bf63f00ec21eb4e43bc5c1a45803915a88a9a9054a6c5cca9782027d3",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260701-5267",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:208a01268cfaec820221499ddb9b20d8bbbefee52746b1defe68667cdc332a5b",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260701-5324",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:ed44275c2062b274a1adfd8bd12373deef1a8007f24a64cf8d0ce2c9c7cee007",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260701-5225",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:35bb6281b6fbc9ec1a16e788b6a4c59a0a09206ffe4b728800807a5ea777a61c",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260630-5013",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:5de7aac28526aa95c6c13f26beb0419e0adfa714ca8134b6385e5fcc93083428",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260630-5059",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:68c96e960791cf8c4b5cc2cb4a1a1cb017b5e0f4f1c6b4dcd543005bb2dab30e",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260630-5011",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:c1943d13c7f62a2ab8f9496cfccc449e8b3eaac27f1d918e4fe7bf34a02d03b0",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260630-5020",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:c70dcc2e6121c524e77d67c61cc3eed53c8a94b2063e1432bb04e76b89498c81",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260629-5065",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:ed34af014d6107375241ef10c2d915a55a3b585cb4a24476e1005c57d44cb4dd",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260629-5035",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:75f11af29609413472ac78736f926281b30c1efa130a6bf276e15c9202b22477",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260629-5023",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:c3924d4d000efc8c5483bbbe1815ea259b0c7da6fb875d5ea7adda27e7ba7d0b",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260629-5052",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:e4fe961f39ec6acea38717344cf6ac5bf0d560752b12b6bc48400aabc0c57ceb",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260629-5041",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:ce897b5835e451141ef9d32d612534ab9ca3bea42881c33f1144865decab1942",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260629-5161",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:d36dfcd6bcd2fcd1876769a699398844ec1c6401a00ff1e06d4d76c46338fcf0",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260626-5206",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:76b2efa22212aba97734cb1f4202a387c2f5fb43901d33efc615e1421455e43b",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260626-5053",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:eac600d44b0a45718a5607fa11720e6d6cce126438324dd73744390daeeff06f",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260626-5168",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:aad75d41553aaf1cdef63693c68f8e13d67bb8061c0aea06a3f6a7a2a3cc6369",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260626-5115",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:8ed92ddebbfef375afb5595da28010fb90ab4929c37f5b3fecd2a4d72ed35685",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260626-5100",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:335184bd18fe64636c560b700e7d93ed3c5e49299748738c9b096435752aad64",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260626-5076",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:2c16888eb0f72cf650cb78b6cc3f025ff4b95b2aac73345207d1f08680ea5077",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260626-5077",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:464799be37a63caeb9155f501cb3ae0958dd835d7c38e99c6ddd04ce66611040",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260626-5085",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:b160a30832cc3d61570bf2db937237582f308a51cd409be4afd999608be89545",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260626-5188",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:7b82f503cbb0c82d8a1e7f46f6e670e181f2f2694ac8c2fcb0b9114cbdf49237",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260626-5214",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:2c11c9dd57b733e6e3e6ea6c92f887667206cb634d94b971c940cbc60a5ad457",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260626-5134",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:c966d3b9af31b744dbc3953c274691153d14557d811be0d80071faa9e8161873",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260625-5173",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:37ac70b16e3b7d15125c46b5b1092a499619a44513f42c99e7444e3ba0164907",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260625-5181",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:8b8b32e40b9071f4e515857d7c87634f2cc996493c15614d479342a86be6876b",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260624-5154",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:78b5e8b9af58999b83ebd7bdee6dfcecb09d8b87a01413e53884b3243f3ae93d",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260624-5139",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:08fedcbbf63715365e051d66d661ac070900e8de3f38a78da9eef83509acbc9a",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260624-5136",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:2c2b9d796c246f1ccff8d1451827677d442123130d8f6f0d324148dc4cfce4e1",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260624-5137",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:11b06a71548ff3857cca2cfcd35902f3338f3eb40ffc1ef21a158fa2771a8017",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260624-5099",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:fe062c3f4c5b2c2e8f93190343e744358da43375e8b095abab48ccde264bf50f",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260624-5203",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:8e401719c52110edc5c075d041d778aefec82305117f08921978c2763a09e0e0",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260624-5186",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:97e432a0113a71340efcf1a06ec5f0b24c1118cc55ab75431710614a5bb958c9",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260624-5198",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:c8073338c49169c4e73e34d095cf2170f6e0a64244ec6bbe9b15e7f88822f925",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260624-5088",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:3a93b90fb68f8fb15260fc68db0367a873803c7d087fa2eaed4526c25290d29d",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260623-5104",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:52a2f31bdaca1428888274efd986bc699fe8a47b831ebffd72aac5cddf9df890",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260623-5063",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:1abcc2ac3d35760d81b9b7d339550958f64f714ccff23e64ffb85570883baf82",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260623-5053",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:94a5ec8602521318057af1063c77e73222d1d847da5e26fff17992e278ff98f7",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260623-5081",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:749f870a4919a6f9ed9be3ff38ca2929040284acb7ca064659e48f64241bf688",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260623-5085",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:fc3bbed9fa7801a3b4c266f404af5973cc5cdceae53726300a7e0f81d044519d",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260623-5056",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:98edb14742830c978ff88bc0d3fc00e2ca83afd7ba0c4b259ccf1c7b819c0f78",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260623-5007",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:2dd5ac037377b18348ace2d55159a4a05589d2134c90fb0d090927b4310779fe",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260623-5121",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:d7b95962b83a7ad647a79ea67aece9e5ce25bdeb9082b572f42369c66c2f547b",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260622-5338",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:5fa78f37aa8c977019818048a105b01175d2fd822184fef02a4a058f75fe6aec",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260622-5190",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:fe929378722a2577aec45614afbbd81381136405e1cc0f2b4dbb5b7aa0bbbcac",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260622-5096",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:95f5db5291271eebfcc32d7e960e9e7862e325d8058b13ae4b6a71ef91be69d3",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260622-5134",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:1c9211e2d625ea24ff24dab82170a81905744c6225a884c0eea2f76f416b3b37",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260622-5177",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:39342285af4b225897ff0758ac2cab73e8a45bd5c306d37dbc6bf0f12898a418",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260618-3105",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:bd961e613da7c92b55197fab79c48fa52dae4ba06aea299c095070b19807d62f",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260618-3076",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:79e603c290fdc54e0c1faba09e20852bb34c9aa53ee2020109f65dc5a181ff50",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "20260618-3096",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:95b343e44cf3fcf6189a4b4c9fc57ae97b3358f8c07b970653b6726583672ae4",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-11",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-10",
+      "record_id": "PUR-2026-00043",
+      "source": "va-scc",
+      "source_presence": "retained_missing"
     }
   ],
-  "generated_at": "2026-12-10T21:14:37.306784+00:00",
+  "generated_at": "2026-12-11T22:17:29.058801+00:00",
   "schema_version": "1.0"
 }
