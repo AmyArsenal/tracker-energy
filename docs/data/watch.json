@@ -1,10 +1,10 @@
 {
- "built_at": "2026-12-13T20:18:22Z",
+ "built_at": "2026-12-14T23:14:31Z",
  "stats": {
-  "docs": 1863,
+  "docs": 1879,
   "venues": 6,
-  "new_7d": 126,
-  "eligible": 1651
+  "new_7d": 134,
+  "eligible": 1666
  },
  "filed": [
   {
@@ -60,26 +60,6 @@
  ],
  "calendar": [
   {
-   "id": "caiso:market-simulation-cira-technology-upgrade-dec-14-2026-0900-am",
-   "src": "caiso",
-   "src_name": "California ISO",
-   "date": "2026-12-14",
-   "title": "Market Simulation - CIRA Technology Upgrade",
-   "plain": "Market Simulation will take up wholesale-market rules.",
-   "docket": null,
-   "url": "https://www.caiso.com/meetings-events/calendar/market-simulation-cira-technology-upgrade-dec-14-2026-0900-am"
-  },
-  {
-   "id": "pjm:cifp-rbp:20261214-agenda.pdf",
-   "src": "pjm",
-   "src_name": "PJM Interconnection",
-   "date": "2026-12-14",
-   "title": "Critical Issue Fast Path - Reliability Backstop Procurement - 20261214 agenda",
-   "plain": "Critical Issue Fast Path - Reliability Backstop Procurement will take up grid reliability rules.",
-   "docket": "CIFP-RBP",
-   "url": "https://www.pjm.com/-/media/DotCom/committees-groups/cifp-rbp/2026/20261214/20261214-agenda.pdf"
-  },
-  {
    "id": "ercot:12162026-Training-for-Large-Load",
    "src": "ercot",
    "src_name": "ERCOT",
@@ -88,6 +68,26 @@
    "plain": "Performance, Disturbance, Compliance Working Group will take up large-load grid connections.",
    "docket": null,
    "url": "https://www.ercot.com/calendar/12162026-Training-for-Large-Load"
+  },
+  {
+   "id": "pjm:mrc:20261216-item-01---manual-xx---large-load-registry.pdf",
+   "src": "pjm",
+   "src_name": "PJM Interconnection",
+   "date": "2026-12-16",
+   "title": "Markets and Reliability Committee - Item 01 - Manual XX - Large Load Registry (PDF)",
+   "plain": "Markets and Reliability Committee will take up MISO's reliability rules for connecting large loads.",
+   "docket": "MRC",
+   "url": "https://www.pjm.com//-/media/DotCom/committees-groups/committees/mrc/2026/20261216/20261216-item-01---manual-xx---large-load-registry.pdf"
+  },
+  {
+   "id": "caiso:market-simulation-extended-day-ahead-market-enhancements-2026-dec-16-2026-0100-p",
+   "src": "caiso",
+   "src_name": "California ISO",
+   "date": "2026-12-16",
+   "title": "Market Simulation - Extended Day-Ahead Market Enhancements 2026",
+   "plain": "Market Simulation will take up wholesale-market rules.",
+   "docket": null,
+   "url": "https://www.caiso.com/meetings-events/calendar/market-simulation-extended-day-ahead-market-enhancements-2026-dec-16-2026-0100-pm"
   }
  ]
 }
