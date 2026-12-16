@@ -1356,6 +1356,42 @@
    "responds_to": null,
    "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261208-5007",
    "has_document": true
+  },
+  {
+   "accession": "20261214-5349",
+   "date": "12/14/2026",
+   "party": "Sierra Club",
+   "role": "protestor",
+   "phase": "protests",
+   "filing_type": "Comment on Filing",
+   "summary": "Comments of Sierra Club Members and Supporters in response to FERC's 06/18/2026 Show Cause Orders re the New York Independent System Operator, Inc.'s Large Load Interconnection filings under EL26-69 et al.",
+   "responds_to": null,
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261214-5349",
+   "has_document": true
+  },
+  {
+   "accession": "20261214-5442",
+   "date": "12/14/2026",
+   "party": "Sierra Club",
+   "role": "protestor",
+   "phase": "protests",
+   "filing_type": "Comment on Filing",
+   "summary": "Limited Protest of Public Interest Organizations to New York Independent System Operator Inc.\u2019s 11/16/2026 filing under ER27-517, et al.",
+   "responds_to": null,
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261214-5442",
+   "has_document": true
+  },
+  {
+   "accession": "20261214-5445",
+   "date": "12/14/2026",
+   "party": "Sierra Club",
+   "role": "protestor",
+   "phase": "protests",
+   "filing_type": "Comment on Filing",
+   "summary": "Comments and Clarification Requests of Public Interest Organizations of Sierra Club et al. re New York Transmission Owners's 11/16/2026 filing under ER27-529 et al.",
+   "responds_to": null,
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261214-5445",
+   "has_document": true
   }
  ]
 }

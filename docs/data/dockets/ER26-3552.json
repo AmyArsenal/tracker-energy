@@ -696,6 +696,42 @@
    "responds_to": null,
    "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261208-5087",
    "has_document": true
+  },
+  {
+   "accession": "20261214-5464",
+   "date": "12/14/2026",
+   "party": "Midcontinent Independent System Operator Inc.",
+   "role": "intervenor",
+   "phase": "answers",
+   "filing_type": "Answer/Response to a Pleading/Motion",
+   "summary": "Motion for Leave to Answer and Answer of the Midcontinent Independent System Operator Inc. to Motion to Consolidate Proceedings and Establish Paper Hearing Procedures under ER27-25, et al.",
+   "responds_to": "20260818-5152",
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261214-5464",
+   "has_document": true
+  },
+  {
+   "accession": "20261214-5465",
+   "date": "12/14/2026",
+   "party": "GREEN BAY PACKAGING INC",
+   "role": "intervenor",
+   "phase": "interventions",
+   "filing_type": "Motion/Notice of Intervention",
+   "summary": "GREEN BAY PACKAGING INC enters the docket as a party without stating a merits position.",
+   "responds_to": null,
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261214-5465",
+   "has_document": true
+  },
+  {
+   "accession": "20261214-5502",
+   "date": "12/14/2026",
+   "party": "Sierra Club",
+   "role": "protestor",
+   "phase": "protests",
+   "filing_type": "Comment on Filing",
+   "summary": "Comments of Community Organizations and Clean Energy Advocates on Midcontinent Independent System Operator's 11/23/2026 Answer to 10/09/2026 Deficiency Letter under ER26-3552.",
+   "responds_to": "20260818-5152",
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261214-5502",
+   "has_document": true
   }
  ]
 }
