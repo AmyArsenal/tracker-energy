@@ -1,10 +1,10 @@
 {
- "built_at": "2026-12-16T16:17:48Z",
+ "built_at": "2026-12-17T11:53:40Z",
  "stats": {
-  "docs": 1880,
+  "docs": 1883,
   "venues": 6,
-  "new_7d": 129,
-  "eligible": 1667
+  "new_7d": 125,
+  "eligible": 1673
  },
  "filed": [
   {
@@ -60,16 +60,6 @@
  ],
  "calendar": [
   {
-   "id": "caiso:comments-due-storage-design-and-modeling-dec-17-2026-1200-am",
-   "src": "caiso",
-   "src_name": "California ISO",
-   "date": "2026-12-17",
-   "title": "Comments due - Storage Design and Modeling",
-   "plain": "Comments due will take up storage on the grid.",
-   "docket": null,
-   "url": "https://www.caiso.com/meetings-events/calendar/comments-due-storage-design-and-modeling-dec-17-2026-1200-am"
-  },
-  {
    "id": "caiso:extended-day-ahead-market-congestion-revenue-allocation-dec-18-2026-1000-am",
    "src": "caiso",
    "src_name": "California ISO",
@@ -78,6 +68,16 @@
    "plain": "Extended Day-Ahead Market Congestion Revenue Allocation will take up wholesale-market rules.",
    "docket": null,
    "url": "https://www.caiso.com/meetings-events/calendar/extended-day-ahead-market-congestion-revenue-allocation-dec-18-2026-1000-am"
+  },
+  {
+   "id": "caiso:comments-due-2026-2027-transmission-planning-process-dec-21-2026-1200-am",
+   "src": "caiso",
+   "src_name": "California ISO",
+   "date": "2026-12-21",
+   "title": "Comments due - 2026-2027 Transmission Planning Process",
+   "plain": "Comments due will take up transmission planning.",
+   "docket": null,
+   "url": "https://www.caiso.com/meetings-events/calendar/comments-due-2026-2027-transmission-planning-process-dec-21-2026-1200-am"
   },
   {
    "id": "miso:oms-resource-adequacy-committee-meeting---january-6-2027",

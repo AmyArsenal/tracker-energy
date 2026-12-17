@@ -2184,6 +2184,66 @@
    "responds_to": null,
    "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261210-5062",
    "has_document": true
+  },
+  {
+   "accession": "20261216-5118",
+   "date": "12/16/2026",
+   "party": "Citizens Utility Board of Minnesota",
+   "role": "intervenor",
+   "phase": "interventions",
+   "filing_type": "Motion/Notice of Intervention",
+   "summary": "Citizens Utility Board of Minnesota enters the docket as a party without stating a merits position.",
+   "responds_to": null,
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261216-5118",
+   "has_document": false
+  },
+  {
+   "accession": "20261216-5193",
+   "date": "12/16/2026",
+   "party": "Sierra Club",
+   "role": "protestor",
+   "phase": "protests",
+   "filing_type": "Comment on Filing",
+   "summary": "Comments of 665 Sierra Club members and supporters on Large Load Interconnection under EL26-70 et al.",
+   "responds_to": null,
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261216-5193",
+   "has_document": false
+  },
+  {
+   "accession": "20261216-5202",
+   "date": "12/16/2026",
+   "party": "Organization of MISO States, Inc.",
+   "role": "intervenor",
+   "phase": "interventions",
+   "filing_type": "Motion/Notice of Intervention",
+   "summary": "Organization of MISO States, Inc. enters the docket as a party without stating a merits position.",
+   "responds_to": null,
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261216-5202",
+   "has_document": true
+  },
+  {
+   "accession": "20261216-5207",
+   "date": "12/16/2026",
+   "party": "Organization of MISO States, Inc.",
+   "role": "intervenor",
+   "phase": "interventions",
+   "filing_type": "Motion/Notice of Intervention",
+   "summary": "Organization of MISO States, Inc. enters the docket as a party without stating a merits position.",
+   "responds_to": null,
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261216-5207",
+   "has_document": true
+  },
+  {
+   "accession": "20261216-5340",
+   "date": "12/16/2026",
+   "party": "Hoosier Energy Rural Electric Cooperative, Inc.",
+   "role": "intervenor",
+   "phase": "interventions",
+   "filing_type": "Motion/Notice of Intervention",
+   "summary": "Hoosier Energy Rural Electric Cooperative, Inc. enters the docket as a party without stating a merits position.",
+   "responds_to": null,
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261216-5340",
+   "has_document": true
   }
  ]
 }
