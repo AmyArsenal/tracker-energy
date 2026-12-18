@@ -2244,6 +2244,90 @@
    "responds_to": null,
    "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261216-5340",
    "has_document": true
+  },
+  {
+   "accession": "20261216-5368",
+   "date": "12/16/2026",
+   "party": "COMITY INC.",
+   "role": "protestor",
+   "phase": "protests",
+   "filing_type": "Comment on Filing",
+   "summary": "Comments of Comity Inc. in support of Midcontinent Independent System Operator, Inc.'s Large Load Review, Cost Recovery and Transmission Services under ER27-526 et al.",
+   "responds_to": null,
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261216-5368",
+   "has_document": false
+  },
+  {
+   "accession": "20261216-5400",
+   "date": "12/16/2026",
+   "party": "Citizens Utility Board of Minnesota",
+   "role": "protestor",
+   "phase": "protests",
+   "filing_type": "Comment on Filing",
+   "summary": "Joint Protest of the Minnesota Department of Commerce, et al. of the Midcontinent Independent System Operator, Inc. Large Load Review, Cost Recovery and Transmission Services Filing under ER27-526 et al.",
+   "responds_to": null,
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261216-5400",
+   "has_document": true
+  },
+  {
+   "accession": "20261216-5418",
+   "date": "12/16/2026",
+   "party": "Verrus LLC",
+   "role": "protestor",
+   "phase": "protests",
+   "filing_type": "Comment on Filing",
+   "summary": "Limited Protest of Verrus LLC re Midcontinent Independent System Operator, Inc.\u2019s proposed filings under ER27-526 et al.",
+   "responds_to": null,
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261216-5418",
+   "has_document": false
+  },
+  {
+   "accession": "20261216-5441",
+   "date": "12/16/2026",
+   "party": "Tract Holding Company I, LLC",
+   "role": "intervenor",
+   "phase": "interventions",
+   "filing_type": "Motion/Notice of Intervention",
+   "summary": "Tract Holding Company I, LLC enters the docket as a party without stating a merits position.",
+   "responds_to": null,
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261216-5441",
+   "has_document": false
+  },
+  {
+   "accession": "20261217-5199",
+   "date": "12/17/2026",
+   "party": "Hoosier Energy Rural Electric Cooperative, Inc.",
+   "role": "intervenor",
+   "phase": "interventions",
+   "filing_type": "Motion/Notice of Intervention",
+   "summary": "Hoosier Energy Rural Electric Cooperative, Inc. enters the docket as a party without stating a merits position.",
+   "responds_to": null,
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261217-5199",
+   "has_document": true
+  },
+  {
+   "accession": "20261217-5275",
+   "date": "12/17/2026",
+   "party": "Middle River Power LLC",
+   "role": "intervenor",
+   "phase": "interventions",
+   "filing_type": "Motion to Intervene Out of Time",
+   "summary": "Middle River Power LLC enters the docket as a party without stating a merits position.",
+   "responds_to": null,
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261217-5275",
+   "has_document": false
+  },
+  {
+   "accession": "20261217-5334",
+   "date": "12/17/2026",
+   "party": "Fresh Energy",
+   "role": "intervenor",
+   "phase": "interventions",
+   "filing_type": "Motion to Intervene Out of Time",
+   "summary": "Fresh Energy enters the docket as a party without stating a merits position.",
+   "responds_to": null,
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261217-5334",
+   "has_document": false
   }
  ]
 }

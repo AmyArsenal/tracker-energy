@@ -1392,6 +1392,18 @@
    "responds_to": null,
    "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261214-5445",
    "has_document": true
+  },
+  {
+   "accession": "20261217-5275",
+   "date": "12/17/2026",
+   "party": "Middle River Power LLC",
+   "role": "intervenor",
+   "phase": "interventions",
+   "filing_type": "Motion to Intervene Out of Time",
+   "summary": "Middle River Power LLC enters the docket as a party without stating a merits position.",
+   "responds_to": null,
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261217-5275",
+   "has_document": false
   }
  ]
 }

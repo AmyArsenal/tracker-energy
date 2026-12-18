@@ -1,10 +1,10 @@
 {
- "built_at": "2026-12-17T11:53:40Z",
+ "built_at": "2026-12-18T11:34:12Z",
  "stats": {
-  "docs": 1883,
+  "docs": 1801,
   "venues": 6,
-  "new_7d": 125,
-  "eligible": 1673
+  "new_7d": 120,
+  "eligible": 1633
  },
  "filed": [
   {
@@ -60,16 +60,6 @@
  ],
  "calendar": [
   {
-   "id": "caiso:extended-day-ahead-market-congestion-revenue-allocation-dec-18-2026-1000-am",
-   "src": "caiso",
-   "src_name": "California ISO",
-   "date": "2026-12-18",
-   "title": "Extended Day-Ahead Market Congestion Revenue Allocation",
-   "plain": "Extended Day-Ahead Market Congestion Revenue Allocation will take up wholesale-market rules.",
-   "docket": null,
-   "url": "https://www.caiso.com/meetings-events/calendar/extended-day-ahead-market-congestion-revenue-allocation-dec-18-2026-1000-am"
-  },
-  {
    "id": "caiso:comments-due-2026-2027-transmission-planning-process-dec-21-2026-1200-am",
    "src": "caiso",
    "src_name": "California ISO",
@@ -78,6 +68,16 @@
    "plain": "Comments due will take up transmission planning.",
    "docket": null,
    "url": "https://www.caiso.com/meetings-events/calendar/comments-due-2026-2027-transmission-planning-process-dec-21-2026-1200-am"
+  },
+  {
+   "id": "caiso:interconnection-customer-user-group-dec-22-2026-0100-pm",
+   "src": "caiso",
+   "src_name": "California ISO",
+   "date": "2026-12-22",
+   "title": "Interconnection Customer User Group",
+   "plain": "Interconnection Customer User Group will take up grid interconnection rules.",
+   "docket": null,
+   "url": "https://www.caiso.com/meetings-events/calendar/interconnection-customer-user-group-dec-22-2026-0100-pm"
   },
   {
    "id": "miso:oms-resource-adequacy-committee-meeting---january-6-2027",
