@@ -2291,7 +2291,7 @@
    "summary": "Tract Holding Company I, LLC enters the docket as a party without stating a merits position.",
    "responds_to": null,
    "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261216-5441",
-   "has_document": false
+   "has_document": true
   },
   {
    "accession": "20261217-5199",
@@ -2327,6 +2327,18 @@
    "summary": "Fresh Energy enters the docket as a party without stating a merits position.",
    "responds_to": null,
    "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261217-5334",
+   "has_document": false
+  },
+  {
+   "accession": "20261217-5444",
+   "date": "12/17/2026",
+   "party": "EARTHJUSTICE",
+   "role": "protestor",
+   "phase": "protests",
+   "filing_type": "Comment on Filing",
+   "summary": "Protest of Community Organizations and Clean Energy Advocates to the proposed tariff revisions of Midcontinent Independent System Operator, Inc. under ER27-70 et al.",
+   "responds_to": null,
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261217-5444",
    "has_document": false
   }
  ]

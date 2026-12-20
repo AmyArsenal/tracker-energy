@@ -1,10 +1,10 @@
 {
- "built_at": "2026-12-18T11:34:12Z",
+ "built_at": "2026-12-20T11:03:45Z",
  "stats": {
-  "docs": 1801,
+  "docs": 1894,
   "venues": 6,
-  "new_7d": 120,
-  "eligible": 1633
+  "new_7d": 136,
+  "eligible": 1691
  },
  "filed": [
   {
@@ -38,14 +38,14 @@
    "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261210-4000"
   },
   {
-   "id": "ferc:20261201-3043",
+   "id": "ferc:20261218-3087",
    "src": "ferc",
    "src_name": "FERC eLibrary",
-   "date": "2026-12-01",
-   "title": "Letter order accepting Southwest Power Pool, Inc.'s 09/02/2026 filing of proposed revisions to Attachment AE of its Open Access Transmission Tariff to clarify commitment, deployment, and curtailment etc. under ER26-3685.",
+   "date": "2026-12-18",
+   "title": "Order Accepting Agreements re American Transmission Company LLC et al. under ER26-3265.",
    "plain": "FERC acts on transmission planning.",
-   "docket": "ER26-3685-000",
-   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261201-3043"
+   "docket": "ER26-3265-001",
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261218-3087"
   },
   {
    "id": "va-scc:PUR-2026-00202:docket",
