@@ -1,10 +1,10 @@
 {
- "built_at": "2026-12-21T13:29:23Z",
+ "built_at": "2026-12-23T12:39:29Z",
  "stats": {
-  "docs": 1900,
+  "docs": 1916,
   "venues": 6,
-  "new_7d": 141,
-  "eligible": 1688
+  "new_7d": 146,
+  "eligible": 1701
  },
  "filed": [
   {
@@ -46,29 +46,9 @@
    "plain": "FERC acts on transmission planning.",
    "docket": "ER26-3265-001",
    "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261218-3087"
-  },
-  {
-   "id": "va-scc:PUR-2026-00202:docket",
-   "src": "va-scc",
-   "src_name": "Virginia State Corporation Commission",
-   "date": "2026-11-30",
-   "title": "Shenandoah Valley Electric Cooperative - General Rate Request",
-   "plain": "A Virginia utility asks Virginia regulators to approve the rates and rules for grid service.",
-   "docket": "PUR-2026-00202",
-   "url": "https://www.scc.virginia.gov/docketsearch#/caseDetails/PUR-2026-00202"
   }
  ],
  "calendar": [
-  {
-   "id": "caiso:interconnection-customer-user-group-dec-22-2026-0100-pm",
-   "src": "caiso",
-   "src_name": "California ISO",
-   "date": "2026-12-22",
-   "title": "Interconnection Customer User Group",
-   "plain": "Interconnection Customer User Group will take up grid interconnection rules.",
-   "docket": null,
-   "url": "https://www.caiso.com/meetings-events/calendar/interconnection-customer-user-group-dec-22-2026-0100-pm"
-  },
   {
    "id": "caiso:market-update-dec-24-2026-1000-am",
    "src": "caiso",
@@ -78,6 +58,16 @@
    "plain": "Market Update will take up wholesale-market rules.",
    "docket": null,
    "url": "https://www.caiso.com/meetings-events/calendar/market-update-dec-24-2026-1000-am"
+  },
+  {
+   "id": "caiso:interconnection-customer-user-group-jan-05-2027-0100-pm",
+   "src": "caiso",
+   "src_name": "California ISO",
+   "date": "2027-01-05",
+   "title": "Interconnection Customer User Group",
+   "plain": "Interconnection Customer User Group will take up grid interconnection rules.",
+   "docket": null,
+   "url": "https://www.caiso.com/meetings-events/calendar/interconnection-customer-user-group-jan-05-2027-0100-pm"
   },
   {
    "id": "miso:oms-resource-adequacy-committee-meeting---january-6-2027",

@@ -2040,6 +2040,102 @@
    "responds_to": null,
    "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261217-5334",
    "has_document": false
+  },
+  {
+   "accession": "20261221-5203",
+   "date": "12/21/2026",
+   "party": "Information Technology Industry Council",
+   "role": "intervenor",
+   "phase": "interventions",
+   "filing_type": "Motion/Notice of Intervention",
+   "summary": "Information Technology Industry Council enters the docket as a party without stating a merits position.",
+   "responds_to": null,
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261221-5203",
+   "has_document": true
+  },
+  {
+   "accession": "20261221-5285",
+   "date": "12/21/2026",
+   "party": "Voltus, Inc.",
+   "role": "intervenor",
+   "phase": "answers",
+   "filing_type": "Answer/Response to a Pleading/Motion",
+   "summary": "Answer of Voltus, Inc. to the 11/20/2026 Show Cause Response filed by Southwest Power Pool, Inc. under EL26-68.",
+   "responds_to": null,
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261221-5285",
+   "has_document": true
+  },
+  {
+   "accession": "20261221-5329",
+   "date": "12/21/2026",
+   "party": "Southwest Power Pool Transmission Owner Group",
+   "role": "protestor",
+   "phase": "protests",
+   "filing_type": "Comment on Filing",
+   "summary": "Comments of the Southwest Power Pool Transmission Owner Group in support of Southwest Power Pool, Inc.'s 11/20/2026 Response under EL26-68.",
+   "responds_to": null,
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261221-5329",
+   "has_document": true
+  },
+  {
+   "accession": "20261221-5349",
+   "date": "12/21/2026",
+   "party": "Luminary Strategies, LLC",
+   "role": "protestor",
+   "phase": "protests",
+   "filing_type": "Comment on Filing",
+   "summary": "Comments of Luminary Strategies, LLC in response to the Commission\u2019s Show Cause Order and the 11/20/2026 Response of Southwest Power Pool, Inc. in support of a Conditional Firm Service framework proposed by Silverton Power, Inc. under EL26-68.",
+   "responds_to": null,
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261221-5349",
+   "has_document": true
+  },
+  {
+   "accession": "20261221-5369",
+   "date": "12/21/2026",
+   "party": "Crusoe Technologies LLC",
+   "role": "protestor",
+   "phase": "protests",
+   "filing_type": "Comment on Filing",
+   "summary": "Comments of Crusoe Technologies LLC in response to Southwest Power Pool, Inc.\u2019s response to Order Instituting Proceeding under Section 206 of the Federal Power Act et al. under EL26-68",
+   "responds_to": null,
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261221-5369",
+   "has_document": true
+  },
+  {
+   "accession": "20261221-5383",
+   "date": "12/21/2026",
+   "party": "Silverton Power, Inc.",
+   "role": "protestor",
+   "phase": "protests",
+   "filing_type": "Comment on Filing",
+   "summary": "Comments of Silverton Power, Inc. in response to the FERC\u2019s Show Cause Order and the 11/20/2026 response filed by Southwest Power Pool, Inc. under EL26-68.",
+   "responds_to": null,
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261221-5383",
+   "has_document": true
+  },
+  {
+   "accession": "20261221-5454",
+   "date": "12/21/2026",
+   "party": "Invenergy Wind Development North America LLC",
+   "role": "protestor",
+   "phase": "protests",
+   "filing_type": "Comment on Filing",
+   "summary": "Request for Clarification and Comments of Invenergy Wind Development North America LLC, et al. on the response of Southwest Power Pool, Inc. filed on 11/20/2026 under EL26-68.",
+   "responds_to": null,
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261221-5454",
+   "has_document": true
+  },
+  {
+   "accession": "20261221-5455",
+   "date": "12/21/2026",
+   "party": "Advanced Power Alliance",
+   "role": "protestor",
+   "phase": "protests",
+   "filing_type": "Comment on Filing",
+   "summary": "Response Comments and Request for Clarification of Advanced Power Alliance, et al. related to abeyance in response to FERC\u2019s 06/18/2026 order to show cause etc. under EL26-68.",
+   "responds_to": null,
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261221-5455",
+   "has_document": true
   }
  ]
 }
