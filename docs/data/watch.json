@@ -1,10 +1,10 @@
 {
- "built_at": "2026-12-23T12:39:29Z",
+ "built_at": "2026-12-24T12:45:52Z",
  "stats": {
-  "docs": 1916,
+  "docs": 1911,
   "venues": 6,
-  "new_7d": 146,
-  "eligible": 1701
+  "new_7d": 99,
+  "eligible": 1704
  },
  "filed": [
   {
@@ -50,16 +50,6 @@
  ],
  "calendar": [
   {
-   "id": "caiso:market-update-dec-24-2026-1000-am",
-   "src": "caiso",
-   "src_name": "California ISO",
-   "date": "2026-12-24",
-   "title": "Market Update",
-   "plain": "Market Update will take up wholesale-market rules.",
-   "docket": null,
-   "url": "https://www.caiso.com/meetings-events/calendar/market-update-dec-24-2026-1000-am"
-  },
-  {
    "id": "caiso:interconnection-customer-user-group-jan-05-2027-0100-pm",
    "src": "caiso",
    "src_name": "California ISO",
@@ -68,6 +58,16 @@
    "plain": "Interconnection Customer User Group will take up grid interconnection rules.",
    "docket": null,
    "url": "https://www.caiso.com/meetings-events/calendar/interconnection-customer-user-group-jan-05-2027-0100-pm"
+  },
+  {
+   "id": "caiso:market-simulation-cira-technology-upgrade-jan-05-2027-0900-am",
+   "src": "caiso",
+   "src_name": "California ISO",
+   "date": "2027-01-05",
+   "title": "Market Simulation - CIRA Technology Upgrade",
+   "plain": "Market Simulation will take up wholesale-market rules.",
+   "docket": null,
+   "url": "https://www.caiso.com/meetings-events/calendar/market-simulation-cira-technology-upgrade-jan-05-2027-0900-am"
   },
   {
    "id": "miso:oms-resource-adequacy-committee-meeting---january-6-2027",
