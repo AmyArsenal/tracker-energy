@@ -46633,8 +46633,50 @@
       "record_id": "20260701-5267",
       "source": "ferc",
       "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:55e481dd7ac197cbe0b3ff66bf95c5b7bc19c6c35987d2d177c26041759dd62f",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-27",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-26",
+      "record_id": "20260930-5211",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:b40e33ab1461090cbdf6178ae2bd03efac45c99a90aa210e3abd0bb2a0af63bd",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-27",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-26",
+      "record_id": "20260929-5145",
+      "source": "ferc",
+      "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:b2063ef060d5f1fa99812d7172407efc800f02e4f08e10369e80159b075e6bfc",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2026-12-27",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-26",
+      "record_id": "20260731-5157",
+      "source": "ferc",
+      "source_presence": "retained_missing"
     }
   ],
-  "generated_at": "2026-12-26T11:53:20.527037+00:00",
+  "generated_at": "2026-12-27T11:59:38.629212+00:00",
   "schema_version": "1.0"
 }
