@@ -1,10 +1,10 @@
 {
- "built_at": "2026-12-28T14:47:52Z",
+ "built_at": "2026-12-30T13:06:58Z",
  "stats": {
-  "docs": 1909,
+  "docs": 1919,
   "venues": 6,
-  "new_7d": 82,
-  "eligible": 1705
+  "new_7d": 78,
+  "eligible": 1695
  },
  "filed": [
   {
@@ -70,14 +70,14 @@
    "url": "https://www.caiso.com/meetings-events/calendar/market-simulation-cira-technology-upgrade-jan-05-2027-0900-am"
   },
   {
-   "id": "miso:oms-resource-adequacy-committee-meeting---january-6-2027",
-   "src": "miso",
-   "src_name": "Midcontinent Independent System Operator",
-   "date": "2027-01-06",
-   "title": "OMS Resource Adequacy Committee Meeting - January 6, 2027",
-   "plain": "OMS Resource Adequacy Committee Meeting will take up how the grid secures enough capacity.",
-   "docket": null,
-   "url": "https://www.misoenergy.org/events/2027/oms-resource-adequacy-committee-meeting---january-6-2027/"
+   "id": "pjm:pc:20270105-item-05---reliability-compliance-update---presentation.pdf",
+   "src": "pjm",
+   "src_name": "PJM Interconnection",
+   "date": "2027-01-05",
+   "title": "Planning Committee - Item 05 - Reliability Compliance Update - Presentation (PDF)",
+   "plain": "Planning Committee will take up grid reliability rules.",
+   "docket": "PC",
+   "url": "https://www.pjm.com//-/media/DotCom/committees-groups/committees/pc/2027/20270105/20270105-item-05---reliability-compliance-update---presentation.pdf"
   }
  ]
 }
