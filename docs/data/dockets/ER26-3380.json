@@ -2004,6 +2004,18 @@
    "responds_to": null,
    "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261211-0010",
    "has_document": false
+  },
+  {
+   "accession": "20261229-5386",
+   "date": "12/29/2026",
+   "party": "PJM Interconnection, L.L.C.",
+   "role": "intervenor",
+   "phase": "notices",
+   "filing_type": "Procedural Motion",
+   "summary": "Motion of PJM Interconnection, L.L.C. for Extension of Abeyance and Request for Shortened Answer Period and Expedited Treatment under EL26-108 et al.",
+   "responds_to": null,
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261229-5386",
+   "has_document": true
   }
  ]
 }
