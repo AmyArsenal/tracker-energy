@@ -50497,8 +50497,22 @@
       "record_id": "20260618-3110",
       "source": "ferc",
       "source_presence": "retained_missing"
+    },
+    {
+      "confidence": {
+        "band": "high",
+        "basis": "deterministic source reconciliation"
+      },
+      "event_id": "reconciliation:b099c3e69212f47738c2b5d9c25388c4d27a27e18643385bab45122973cd23da",
+      "event_type": "source.record_missing_from_bounded_discovery",
+      "first_missing_date": "2027-01-01",
+      "interpretation": "Absence from this bounded query is not evidence of withdrawal, closure, or deletion.",
+      "last_seen_date": "2026-12-31",
+      "record_id": "PUR-2026-00091",
+      "source": "va-scc",
+      "source_presence": "retained_missing"
     }
   ],
-  "generated_at": "2026-12-31T13:24:25.184638+00:00",
+  "generated_at": "2027-01-01T13:54:20.217197+00:00",
   "schema_version": "1.0"
 }

@@ -2016,6 +2016,18 @@
    "responds_to": null,
    "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261229-5386",
    "has_document": true
+  },
+  {
+   "accession": "20261231-3026",
+   "date": "12/31/2026",
+   "party": "SECRETARY OF THE COMMISSION, FERC",
+   "role": "commission",
+   "phase": "notices",
+   "filing_type": "Formal Notice",
+   "summary": "Second Notice Addressing Motion to Hold Proceeding in Abeyance re PJM Interconnection, L.L.C. under ER26-3380 et al.",
+   "responds_to": null,
+   "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261231-3026",
+   "has_document": false
   }
  ]
 }
