@@ -1,10 +1,10 @@
 {
- "built_at": "2027-01-01T13:55:38Z",
+ "built_at": "2027-01-02T12:35:37Z",
  "stats": {
-  "docs": 1917,
+  "docs": 1919,
   "venues": 6,
-  "new_7d": 94,
-  "eligible": 1703
+  "new_7d": 91,
+  "eligible": 1702
  },
  "filed": [
   {
@@ -46,16 +46,6 @@
    "plain": "FERC acts on the rates and rules for grid service.",
    "docket": "ER27-848-000",
    "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261217-5054"
-  },
-  {
-   "id": "va-scc:PUR-2026-00205:docket",
-   "src": "va-scc",
-   "src_name": "Virginia State Corporation Commission",
-   "date": "2026-12-11",
-   "title": "Appalachian Power Company - Rate Adjustment Clause related to Transmission Services (T-RAC)",
-   "plain": "A Virginia utility asks Virginia regulators to approve transmission planning.",
-   "docket": "PUR-2026-00205",
-   "url": "https://www.scc.virginia.gov/docketsearch#/caseDetails/PUR-2026-00205"
   }
  ],
  "calendar": [
